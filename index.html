@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Feedback Collection — Login</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card auth-card">
+      <h1>Feedback System</h1>
+      
+
+      <form id="loginForm" class="form">
+        <label>Email<input type="email" id="email" required placeholder="admin@gmail.com"></label>
+        <label>Password<input type="password" id="password" required placeholder="admin123"></label>
+        <div class="row between">
+          <button type="submit" class="btn primary">Sign in</button>
+          <button type="button" id="guestBtn" class="btn">Continue as Guest</button>
+        </div>
+        
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Give Feedback</h2>
+      <form id="feedbackForm" class="form">
+        <label>Name<input type="text" id="name" placeholder="Your name"></label>
+        <label>Email<input type="email" id="femail" placeholder="you@example.com"></label>
+        <label>Category
+          <select id="category">
+            <option>Product</option><option>Service</option><option>Website</option><option>Other</option>
+          </select>
+        </label>
+        <label>Rating
+          <select id="rating">
+            <option value="5">5 — Excellent</option>
+            <option value="4">4 — Very good</option>
+            <option value="3">3 — Good</option>
+            <option value="2">2 — Fair</option>
+            <option value="1">1 — Poor</option>
+          </select>
+        </label>
+        <label>Message<textarea id="message" rows="4" placeholder="Tell us what you think"></textarea></label>
+        <div class="row between">
+          <button type="submit" class="btn primary">Submit Feedback</button>
+          <button type="button" id="exportJSON" class="btn">Export JSON</button>
+        </div>
+      </form>
+      <p id="status" class="muted small"></p>
+    </section>
+
+    
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

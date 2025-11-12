@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Dashboard — Feedback</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Feedback Dashboard</h1>
+    <div class="actions">
+      <button id="logout" class="btn">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <div class="row between">
+        <input id="search" placeholder="Search by name, email, message..." />
+        <select id="filterCategory"><option value="">All categories</option><option>Product</option><option>Service</option><option>Website</option><option>Other</option></select>
+      </div>
+      <div id="stats" class="muted small"></div>
+      <table id="feedbackTable" class="table">
+        <thead><tr><th>#</th><th>Name</th><th>Email</th><th>Category</th><th>Rating</th><th>Message</th><th>When</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div class="row between">
+      </div>
+    </section>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>
